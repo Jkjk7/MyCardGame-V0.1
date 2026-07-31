@@ -1,0 +1,53 @@
+{
+  "events": [
+    {
+      "id": "mysterious_shrine",
+      "title": "神秘神龛",
+      "body": "路边出现一座古老神龛，空气中弥漫着治疗能量。",
+      "choices": [
+        {
+          "text": "祈祷",
+          "effects": [{ "type": "Heal", "value": 15 }]
+        },
+        {
+          "text": "捐出 10 金币",
+          "effects": [{ "type": "LoseGold", "value": 10 }, { "type": "Heal", "value": 25 }]
+        },
+        {
+          "text": "离开",
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "wandering_merchant",
+      "title": "流浪商人",
+      "body": "商人愿意送你一张卡牌，但会收取一些金币。",
+      "choices": [
+        {
+          "text": "接受（-20 金，+1 张挪移）",
+          "effects": [{ "type": "LoseGold", "value": 20 }, { "type": "AddCard", "cardId": "ranger_move" }]
+        },
+        {
+          "text": "离开",
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "ambush",
+      "title": "伏击",
+      "body": "你遭到伏击，损失了一些生命。",
+      "choices": [
+        {
+          "text": "硬扛（-10 HP）",
+          "effects": [{ "type": "Damage", "value": 10 }]
+        },
+        {
+          "text": "花钱消灾（-15 金）",
+          "effects": [{ "type": "LoseGold", "value": 15 }]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "relics": [
+    {
+      "id": "relic_extra_draw",
+      "displayName": "侦查护符",
+      "weight": 4,
+      "description": "每回合开始额外抽 1 张牌。"
+    },
+    {
+      "id": "relic_ranger_move",
+      "displayName": "轻步靴",
+      "weight": 8,
+      "description": "每回合额外获得 1 点移动。"
+    },
+    {
+      "id": "relic_gold_bonus",
+      "displayName": "招财猫",
+      "weight": 8,
+      "description": "战斗金币获取略微提升（占位）。"
+    }
+  ]
+}

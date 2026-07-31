@@ -1,0 +1,16 @@
+{
+  "chapterId": "chapter1",
+  "mainlineLength": 8,
+  "minForkCount": 1,
+  "maxForkCount": 2,
+  "minBattles": 4,
+  "maxBattles": 6,
+  "minRewardNodes": 3,
+  "maxRewardNodes": 5,
+  "maxConsecutiveSameType": 1,
+  "bossMapId": "map_evil_tree",
+  "startingHp": 100,
+  "startingGold": 0,
+  "campfireHealRatio": 0.3,
+  "removeCardCost": 50
+}

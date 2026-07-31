@@ -1,0 +1,142 @@
+{
+  "cards": [
+    {
+      "id": "token_gang_minion",
+      "name": "侠义成员",
+      "cost": 0,
+      "type": "Unit",
+      "rarity": "Common",
+      "attack": 5,
+      "health": 5,
+      "attackType": "Melee",
+      "isDerivedToken": true
+    },
+    {
+      "id": "ranger_claude",
+      "name": "克劳德",
+      "cost": 1,
+      "type": "Unit",
+      "rarity": "Rare",
+      "health": 15,
+      "attackType": "Both",
+      "frontAttack": 10,
+      "backAttack": 8,
+      "baseReviveCounter": 2,
+      "description": "在后排可攻击并拥有8点攻击力"
+    },
+    {
+      "id": "ranger_cursor",
+      "name": "克尔斯尔",
+      "cost": 1,
+      "type": "Unit",
+      "rarity": "Common",
+      "attack": 0,
+      "health": 20,
+      "attackType": "Melee",
+      "baseReviveCounter": 2,
+      "description": "20点生命的前排壁垒"
+    },
+    {
+      "id": "ranger_empower",
+      "name": "强化",
+      "cost": 1,
+      "type": "Spell",
+      "rarity": "Common",
+      "description": "对任意一名随从使用，使其获得+5攻击力",
+      "effects": [
+        { "type": "Empower", "amount": 5 }
+      ]
+    },
+    {
+      "id": "ranger_gang",
+      "name": "侠义团伙",
+      "cost": 2,
+      "type": "Spell",
+      "rarity": "Rare",
+      "description": "召唤3个侠义成员到随机空位",
+      "effects": [
+        {
+          "type": "Summon",
+          "unitId": "token_gang_minion",
+          "count": 3,
+          "randomPosition": true
+        }
+      ]
+    },
+    {
+      "id": "ranger_move",
+      "name": "挪移",
+      "cost": 1,
+      "type": "Spell",
+      "rarity": "Common",
+      "description": "移动一名友方随从",
+      "effects": [
+        { "type": "Move" }
+      ]
+    },
+    {
+      "id": "ranger_heal_fairy",
+      "name": "回复精灵",
+      "cost": 1,
+      "type": "Unit",
+      "rarity": "Rare",
+      "attack": 0,
+      "health": 5,
+      "attackType": "Melee",
+      "description": "回合结束时，治疗周围友方随从5点生命",
+      "triggers": [
+        {
+          "eventName": "OnTurnEnd",
+          "conditions": [],
+          "actions": [
+            { "type": "HealAdjacentAllies", "amount": 5 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ranger_knockback",
+      "name": "击退",
+      "cost": 1,
+      "type": "Spell",
+      "rarity": "Common",
+      "description": "令一个敌方随从后退一格",
+      "effects": [
+        { "type": "Knockback" }
+      ]
+    },
+    {
+      "id": "ranger_draw_two",
+      "name": "无中生有",
+      "cost": 1,
+      "type": "Spell",
+      "rarity": "Common",
+      "description": "抽两张牌",
+      "effects": [
+        { "type": "Draw", "drawCount": 2 }
+      ]
+    },
+    {
+      "id": "ranger_captain",
+      "name": "兵长",
+      "cost": 2,
+      "type": "Unit",
+      "rarity": "Epic",
+      "attack": 8,
+      "health": 15,
+      "attackType": "Melee",
+      "description": "每次移动后尝试发动一次攻击",
+      "triggers": [
+        {
+          "eventName": "OnUnitMoved",
+          "conditions": [
+            { "type": "OwnerMoved" }
+          ],
+          "actions": [
+            { "type": "TryAttack" }
+          ]
+        }
+      ]
+    }
+  ]
+}

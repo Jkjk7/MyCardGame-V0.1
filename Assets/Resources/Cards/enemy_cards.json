@@ -1,0 +1,75 @@
+{
+  "cards": [
+    {
+      "id": "enemy_evil_branch",
+      "name": "邪恶树枝",
+      "cost": 0,
+      "type": "Unit",
+      "attack": 8,
+      "health": 28,
+      "attackType": "Melee",
+      "aiPersonality": "Aggressive"
+    },
+    {
+      "id": "enemy_evil_root",
+      "name": "邪恶树根",
+      "cost": 0,
+      "type": "Unit",
+      "attack": 6,
+      "health": 20,
+      "attackType": "Melee",
+      "aiPersonality": "Clearer"
+    },
+    {
+      "id": "enemy_elite_root",
+      "name": "强化树根",
+      "cost": 0,
+      "type": "Unit",
+      "attack": 10,
+      "health": 30,
+      "attackType": "Melee",
+      "aiPersonality": "Clearer",
+      "description": "危险节点召唤的强力树根"
+    },
+    {
+      "id": "enemy_goblin_warrior",
+      "name": "哥布林战士",
+      "cost": 0,
+      "type": "Unit",
+      "attack": 8,
+      "health": 25,
+      "attackType": "Melee",
+      "aiPersonality": "Balanced"
+    },
+    {
+      "id": "enemy_goblin_archer",
+      "name": "哥布林射手",
+      "cost": 0,
+      "type": "Unit",
+      "attack": 4,
+      "health": 12,
+      "attackType": "Ranged",
+      "aiPersonality": "Balanced"
+    },
+    {
+      "id": "enemy_goblin_elite_warrior",
+      "name": "哥布林强化战士",
+      "cost": 0,
+      "type": "Unit",
+      "attack": 10,
+      "health": 30,
+      "attackType": "Melee",
+      "aiPersonality": "Balanced",
+      "description": "玩家回合结束时获得+5攻击力",
+      "triggers": [
+        {
+          "eventName": "OnTurnEnd",
+          "conditions": [],
+          "actions": [
+            { "type": "GainSelfAttack", "amount": 5 }
+          ]
+        }
+      ]
+    }
+  ]
+}

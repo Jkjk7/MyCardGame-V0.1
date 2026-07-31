@@ -1,0 +1,34 @@
+{
+  "defaultMapId": "map_goblin_nest",
+  "maps": [
+    {
+      "mapId": "map_goblin_nest",
+      "displayName": "哥布林小巢穴",
+      "summonerId": "summoner_goblin_nest",
+      "boardRows": 3,
+      "boardCols": 4,
+      "isBossMap": false,
+      "difficulty": "Easy",
+      "summonerHp": 40
+    },
+    {
+      "mapId": "map_goblin_big_nest",
+      "displayName": "哥布林大巢穴",
+      "summonerId": "summoner_goblin_big_nest",
+      "boardRows": 3,
+      "boardCols": 4,
+      "isBossMap": false,
+      "difficulty": "Medium",
+      "summonerHp": 80
+    },
+    {
+      "mapId": "map_evil_tree",
+      "displayName": "邪恶大树巢穴",
+      "summonerId": "summoner_evil_tree",
+      "boardRows": 2,
+      "boardCols": 4,
+      "isBossMap": true,
+      "summonerHp": 100
+    }
+  ]
+}

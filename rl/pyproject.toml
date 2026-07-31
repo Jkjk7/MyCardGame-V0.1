@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cardfight-rl"
+version = "0.1.0"
+description = "SB3 training environment for CardFight roguelike run"
+requires-python = ">=3.10"
+dependencies = [
+    "gymnasium>=0.29.1",
+    "stable-baselines3>=2.3.0",
+    "sb3-contrib>=2.3.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cardfight*"]
